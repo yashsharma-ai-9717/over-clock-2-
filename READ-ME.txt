@@ -1,0 +1,21 @@
+OVERCLOCK INTERACTIVE WEBSITE DEMO
+
+HOW TO OPEN:
+1. Extract the ZIP file.
+2. Double-click index.html.
+3. Open it in Chrome, Edge, or Firefox.
+
+This is a self-contained HTML page. All supplied photos and the Overclock sign crop
+are embedded directly in the HTML, so there are no missing image folders.
+
+WORKING INTERACTIONS:
+- Navigation and CTA buttons scroll to their sections.
+- Mobile menu opens/closes.
+- Booking form validates required fields.
+- Submitting the demo form copies a formatted enquiry (or downloads it as TXT).
+
+IMPORTANT:
+This is a front-end demo only. It does not create a real booking, reserve a live slot,
+send WhatsApp messages, accept payments, or store customer data in a database.
+To enable direct WhatsApp sending, the owner's verified WhatsApp number and backend/
+integration setup are required.
